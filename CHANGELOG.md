@@ -1,3 +1,7 @@
+### v2.10.0 (2026-12-01)
+
+- [#33](https://github.com/papandreou/subset-font/pull/33) Add notdefOutline option ([k0d13](mailto:40654585+k0d13@users.noreply.github.com))
+
 ### v2.9.0 (2026-09-20)
 
 #### Pull requests
